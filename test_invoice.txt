@@ -1,0 +1,13 @@
+Metro Office Mart
+Invoice No: MOM-2026-114
+Date: 12 Mar 2026
+Bill To: Sunshine Cafe, Banjara Hills, Hyderabad
+
+Description                          Qty    Unit Price      Amount
+A4 Printer Paper (500 sheets)          10        285.00      2,850.00
+Ball Pens - Blue (pack of 50)            4        120.00        480.00
+Stapler - Heavy Duty                     2        349.00        698.00
+
+Subtotal: 4,028.00
+GST @ 18%: 725.04
+Total: 4,753.04
