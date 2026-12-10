@@ -26,7 +26,7 @@ INSTRUCTION = (
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("invoice_file", help="plain-text invoice to extract from")
-    p.add_argument("--adapter", default="./output",
+    p.add_argument("--adapter", default="./adapter",
                    help="path to the saved LoRA adapter")
     args = p.parse_args()
 

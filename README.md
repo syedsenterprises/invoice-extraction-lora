@@ -4,8 +4,11 @@ Fine-tune a small local model (Qwen2.5-0.5B-Instruct) with LoRA so it reads
 invoice text and outputs structured JSON. This is the first of 8 in-demand
 skills being trained into small models and published as open source.
 
-**Status: trained and tested — 99.5% mean field accuracy on 50 held-out
-invoices. Adapter ready to publish.**
+**Status: published. Adapter on GitHub
+([syedsenterprises/invoice-extraction-lora](https://github.com/syedsenterprises/invoice-extraction-lora));
+full merged model on Hugging Face at
+[https://huggingface.co/infonicx/invoice-extraction-qwen2.5-0.5b](https://huggingface.co/infonicx/invoice-extraction-qwen2.5-0.5b).
+99.5% mean field accuracy on 50 held-out invoices.**
 
 ## What the model learns
 
@@ -133,6 +136,9 @@ Other options: `--epochs N`, `--max-eval N` (evaluate on fewer examples),
   training): all 8 fields extracted correctly, including converting
   "12 Mar 2026" to "2026-03-12". Reproduce it with
   `python test_one.py test_invoice.txt` (needs the adapter in `adapter/`).
+- The merged model on Hugging Face was trained again in a fresh Kaggle
+  session (same script, same data) and scored **99.8%** mean field
+  accuracy on the same 50 eval invoices (line_items 49/50).
 
 ## Usage
 
@@ -242,6 +248,13 @@ handles one invoice per call; there is no built-in batching.
 
 ## Publish (open source)
 
+**Hugging Face — done, for the full model:**
+
+- Merged model (base + adapter, ~1 GB) is live at
+  [https://huggingface.co/infonicx/invoice-extraction-qwen2.5-0.5b](https://huggingface.co/infonicx/invoice-extraction-qwen2.5-0.5b).
+  Use it directly with `transformers` — no adapter step needed. The
+  GitHub repo above still holds the adapter, code and dataset.
+
 **GitHub — yes, this is where the contribution goes:**
 
 - `train.py`, `generate_dataset.py`, `README.md`
@@ -254,12 +267,6 @@ handles one invoice per call; there is no built-in batching.
 - Full model weights. A merged 0.5B model is ~1 GB and GitHub caps single
   files at 100 MB. Anyone who wants the full model can load the base model
   from Hugging Face and apply the adapter.
-
-**Hugging Face — optional, for the full model:**
-
-- If you want a one-click merged model, merge the adapter into the base
-  model and upload the result to the Hugging Face Hub (free, built for
-  model weights). The GitHub README should link to it.
 
 ### Licence
 
@@ -288,5 +295,8 @@ handles one invoice per call; there is no built-in batching.
 ## Next steps
 
 1. ~~Run `train.py` on Kaggle and record the eval numbers.~~ Done — 99.5%.
-2. Publish the adapter + code + dataset to GitHub.
+2. ~~Publish the adapter + code + dataset to GitHub.~~ Done —
+   [syedsenterprises/invoice-extraction-lora](https://github.com/syedsenterprises/invoice-extraction-lora).
+   Full merged model also on Hugging Face —
+   [infonicx/invoice-extraction-qwen2.5-0.5b](https://huggingface.co/infonicx/invoice-extraction-qwen2.5-0.5b).
 3. Skill #2 in the sequence: customer-support Q&A for one business.
