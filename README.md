@@ -7,7 +7,7 @@ skills being trained into small models and published as open source.
 **Status: published. Adapter on GitHub
 ([syedsenterprises/invoice-extraction-lora](https://github.com/syedsenterprises/invoice-extraction-lora));
 full merged model on Hugging Face at
-[https://huggingface.co/infonicx/invoice-extraction-qwen2.5-0.5b](https://huggingface.co/infonicx/invoice-extraction-qwen2.5-0.5b).
+[https://huggingface.co/syedsenterprises/invoice-extraction-qwen2.5-0.5b](https://huggingface.co/syedsenterprises/invoice-extraction-qwen2.5-0.5b).
 99.5% mean field accuracy on 50 held-out invoices.**
 
 ## What the model learns
@@ -251,7 +251,7 @@ handles one invoice per call; there is no built-in batching.
 **Hugging Face — done, for the full model:**
 
 - Merged model (base + adapter, ~1 GB) is live at
-  [https://huggingface.co/infonicx/invoice-extraction-qwen2.5-0.5b](https://huggingface.co/infonicx/invoice-extraction-qwen2.5-0.5b).
+  [https://huggingface.co/syedsenterprises/invoice-extraction-qwen2.5-0.5b](https://huggingface.co/syedsenterprises/invoice-extraction-qwen2.5-0.5b).
   Use it directly with `transformers` — no adapter step needed. The
   GitHub repo above still holds the adapter, code and dataset.
 
@@ -298,5 +298,5 @@ handles one invoice per call; there is no built-in batching.
 2. ~~Publish the adapter + code + dataset to GitHub.~~ Done —
    [syedsenterprises/invoice-extraction-lora](https://github.com/syedsenterprises/invoice-extraction-lora).
    Full merged model also on Hugging Face —
-   [infonicx/invoice-extraction-qwen2.5-0.5b](https://huggingface.co/infonicx/invoice-extraction-qwen2.5-0.5b).
+   [syedsenterprises/invoice-extraction-qwen2.5-0.5b](https://huggingface.co/syedsenterprises/invoice-extraction-qwen2.5-0.5b).
 3. Skill #2 in the sequence: customer-support Q&A for one business.
